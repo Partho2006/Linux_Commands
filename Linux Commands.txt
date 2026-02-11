@@ -3,9 +3,6 @@
 pwd
 Shows your current directory.
 
-touch
-Creates an empty file and if exists does not overwrite it.
-
 ls
 Lists files and folders in current directory.
 
@@ -67,6 +64,15 @@ Change file owner.
 ---
 
 ## FILE VIEWING & EDITING
+
+touch
+Creates an empty file and if exists does not overwrite it.
+
+echo "hello" > filename
+To add something in a file and overwrites if has something.
+
+echo "hello world" >> filename
+To append something.
 
 cat file
 Display full file content.
