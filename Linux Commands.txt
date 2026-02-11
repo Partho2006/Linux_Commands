@@ -1,0 +1,224 @@
+## FILE & DIRECTORY MANAGEMENT
+
+pwd
+Shows your current directory.
+
+
+ls
+Lists files and folders in current directory.
+
+
+ls -l
+Shows detailed file info (permissions, owner, size, date).
+
+
+ls -a
+Shows hidden files (starting with dot).
+
+
+cd folder
+Move into a directory.
+
+
+cd ..
+Move one level up.
+
+
+cd ~
+Go to home directory.
+
+
+mkdir foldername
+Create a new folder.
+
+
+rmdir foldername
+Remove empty folder.
+
+
+rm filename
+Delete a file.
+
+
+rm -r foldername
+Delete folder and all contents.
+
+
+cp source destination
+Copy file or folder.
+
+
+mv source destination
+Move or rename file/folder.
+
+---
+
+## PERMISSIONS & OWNERSHIP
+
+chmod 400 file
+Change file permissions (security control).
+
+
+chown user file
+Change file owner.
+
+---
+
+## FILE VIEWING & EDITING
+
+cat file
+Display full file content.
+
+
+less file
+View file page by page.
+
+
+head file
+Show first 10 lines.
+
+
+tail file
+Show last 10 lines.
+
+
+tail -f file
+Live monitor file (used for logs).
+
+
+nano file
+Simple terminal text editor.
+
+
+vim file
+Advanced text editor.
+
+---
+
+## SEARCHING
+
+find . -name filename
+Search for file by name.
+
+
+grep "word" file
+Search text inside file.
+
+
+grep -r "word" .
+Search text inside all files recursively.
+
+---
+
+## PACKAGE MANAGEMENT (Ubuntu)
+
+sudo apt update
+Update package list.
+
+
+sudo apt upgrade
+Upgrade installed packages.
+
+
+sudo apt install package
+Install software.
+
+
+sudo apt remove package
+Uninstall software.
+
+---
+
+## NETWORKING
+
+ping google.com
+Check internet connectivity.
+
+
+curl url
+Fetch data from URL (API testing).
+
+
+wget url
+Download files from internet.
+
+
+ssh user@host
+Connect to remote server.
+
+
+scp file user@host:/path
+Securely copy file to remote server.
+
+---
+
+## PROCESS MANAGEMENT
+
+ps
+Show running processes.
+
+
+ps aux
+Detailed process list.
+
+
+top
+Live system monitor.
+
+
+kill PID
+Stop a process.
+
+
+kill -9 PID
+Force stop a process.
+
+---
+
+## DISK & STORAGE
+
+df -h
+Show disk usage.
+
+
+du -h
+Show folder size.
+
+---
+
+## USER & SYSTEM
+
+whoami
+Show current user.
+
+
+uname -a
+Show system information.
+
+
+history
+Show command history.
+
+
+clear
+Clear terminal screen.
+
+---
+
+## REDIRECTION & PIPES
+
+>
+
+Overwrite output to file.
+
+> >
+
+Append output to file.
+
+|
+Pipe output from one command to another.
+
+Example:
+ls -l | grep ".pem"
+List files and filter only .pem files.
+
