@@ -3,6 +3,8 @@
 pwd
 Shows your current directory.
 
+touch
+Creates an empty file and if exists does not overwrite it.
 
 ls
 Lists files and folders in current directory.
